@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juanseled - ViPlex | Guía Rápida NovaStar</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#e8e8e8;min-height:100vh;padding:20px}
+.container{max-width:500px;margin:0 auto}
+.header{background:#111;padding:15px;margin-bottom:15px;border-radius:16px;text-align:center;border:2px solid #333}
+.header h1{color:#fff;font-size:24px;font-weight:bold}
+.header p{color:#aaa;font-size:12px;margin-top:8px}
+.card{background:#fff;border-radius:16px;padding:20px;margin-bottom:15px;box-shadow:0 2px 10px rgba(0,0,0,0.15);border:1px solid #ddd}
+h2{color:#111;font-size:16px;margin-bottom:15px;border-bottom:2px solid #111;padding-bottom:8px}
+.passwords{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pass-item{background:#f5f5f5;padding:12px;border-radius:8px;text-align:center;border:2px solid #ccc}
+.pass-item .label{font-size:11px;color:#666;margin-bottom:4px}
+.pass-item .value{font-size:14px;font-weight:bold;color:#111;font-family:monospace}
+.pass-item .note{font-size:10px;color:#888;margin-top:4px}
+.section{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 2px 10px rgba(0,0,0,0.1);overflow:hidden;border:1px solid #ddd}
+.section-header{background:#f0f0f0;padding:15px 20px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-left:4px solid #111}
+.section-header h3{font-size:14px;color:#111;display:flex;align-items:center;gap:8px}
+.section-header .arrow{transition:transform 0.3s;font-size:12px;color:#666}
+.section.open .arrow{transform:rotate(180deg)}
+.section-content{display:none;padding:15px 20px;border-top:1px solid #ddd}
+.section.open .section-content{display:block}
+.step{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start}
+.step-num{background:#111;color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:bold;flex-shrink:0}
+.step-text{font-size:13px;color:#333;line-height:1.5}
+.step-text strong{color:#111}
+.tip{background:#f5f5f5;padding:10px 12px;border-radius:8px;font-size:12px;color:#444;margin-top:10px;border-left:3px solid #888}
+.warning{background:#eee;padding:10px 12px;border-radius:8px;font-size:12px;color:#222;margin-top:10px;border-left:3px solid #333}
+.info{background:#f0f0f0;padding:10px 12px;border-radius:8px;font-size:12px;color:#222;margin-top:10px;border-left:3px solid #555}
+.code{background:#e8e8e8;padding:2px 6px;border-radius:4px;font-family:monospace;font-size:12px;color:#111}
+.footer{background:#111;border-radius:16px;padding:20px;text-align:center;color:#fff}
+.footer-logo{font-size:20px;font-weight:bold;margin-bottom:5px}
+.footer-logo span{color:#aaa}
+.footer p{font-size:11px;color:#888;margin-top:8px}
+.quick-ref{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.quick-ref-item{background:#f0f0f0;padding:8px;border-radius:6px;font-size:11px;border:1px solid #ddd}
+.quick-ref-item .label{color:#666}
+.quick-ref-item .value{color:#111;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+<h1 style="font-size:18px;letter-spacing:1px">⚡ JUANSELED - VIPLEX ⚡</h1>
+<p>Guía Rápida NovaStar</p>
+</div>
+
+<!-- CONTRASEÑAS SIEMPRE VISIBLES -->
+<div class="card">
+<h2>🔑 Contraseñas</h2>
+<div class="passwords">
+<div class="pass-item">
+<div class="label">WiFi AP</div>
+<div class="value">SN2008@+</div>
+<div class="note">Equipos nuevos</div>
+</div>
+<div class="pass-item">
+<div class="label">WiFi AP</div>
+<div class="value">12345678</div>
+<div class="note">Equipos antiguos</div>
+</div>
+<div class="pass-item">
+<div class="label">Dispositivo</div>
+<div class="value">SN2008@+</div>
+<div class="note">Login en app</div>
+</div>
+<div class="pass-item">
+<div class="label">Dispositivo</div>
+<div class="value">123456</div>
+<div class="note">Equipos antiguos</div>
+</div>
+</div>
+</div>
+
+<!-- CONEXIÓN WIFI -->
+<div class="section" id="sec-wifi">
+<div class="section-header" onclick="toggleSection('sec-wifi')">
+<h3>📶 Conexión WiFi</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="step"><div class="step-num">1</div><div class="step-text">Ir a <strong>Ajustes WiFi</strong> del celular</div></div>
+<div class="step"><div class="step-num">2</div><div class="step-text">Buscar red <strong>AP + 8 números</strong><br>Ej: <span class="code">AP00007439</span></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text">Conectar con contraseña <strong>SN2008@+</strong> o <strong>12345678</strong></div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text">Aceptar <strong>"Conectar solo esta vez"</strong> cuando avise sin internet</div></div>
+<div class="tip">💡 La red AP son los últimos 8 dígitos del número de serie del equipo</div>
+</div>
+</div>
+
+<!-- AGREGAR DISPOSITIVO -->
+<div class="section" id="sec-device">
+<div class="section-header" onclick="toggleSection('sec-device')">
+<h3>📱 Agregar Dispositivo en App</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="step"><div class="step-num">1</div><div class="step-text">Abrir <strong>ViPlex Handy</strong></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-text">Tocar <strong>"+ Agregar dispositivo"</strong></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text">Seleccionar el <strong>Taurus-XXXXXXXX</strong> de la lista</div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text">Ingresar contraseña <strong>SN2008@+</strong> o <strong>123456</strong></div></div>
+<div class="step"><div class="step-num">5</div><div class="step-text">Verificar conexión: debe aparecer <strong>imagen del dispositivo</strong> arriba con modelo y resolución</div></div>
+<div class="info">ℹ️ Si pide cambiar contraseña, hacelo en el momento para no olvidarte</div>
+</div>
+</div>
+
+<!-- CARGAR CONTENIDO -->
+<div class="section" id="sec-content">
+<div class="section-header" onclick="toggleSection('sec-content')">
+<h3>🎬 Cargar Contenido</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="step"><div class="step-num">1</div><div class="step-text">Ir a <strong>"Gestión de programas"</strong></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-text">Tocar <strong>"+ Nuevo programa"</strong></div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text">Elegir resolución y distribución</div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text">Tocar <strong>"Grupo de medios"</strong> → seleccionar fotos/videos</div></div>
+<div class="step"><div class="step-num">5</div><div class="step-text">Tocar <strong>"Importar"</strong></div></div>
+<div class="step"><div class="step-num">6</div><div class="step-text">Tocar icono <strong>enviar (avión)</strong> arriba derecha</div></div>
+<div class="step"><div class="step-num">7</div><div class="step-text">Seleccionar dispositivo → <strong>"Publicar"</strong></div></div>
+<div class="tip">💡 El contenido queda en loop automáticamente</div>
+</div>
+</div>
+
+<!-- GESTIÓN DE PANTALLA -->
+<div class="section" id="sec-screen">
+<div class="section-header" onclick="toggleSection('sec-screen')">
+<h3>🖥️ Gestión de Pantalla</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<p style="font-size:13px;color:#666;margin-bottom:12px">Acceder desde <strong>"Gestión de pantallas"</strong></p>
+<div class="quick-ref">
+<div class="quick-ref-item"><div class="label">Brillo</div><div class="value">Manual o por horarios</div></div>
+<div class="quick-ref-item"><div class="label">Estado</div><div class="value">Encendido/apagado auto</div></div>
+<div class="quick-ref-item"><div class="label">Fuente</div><div class="value">Interna o HDMI</div></div>
+<div class="quick-ref-item"><div class="label">Hora</div><div class="value">Zona horaria</div></div>
+<div class="quick-ref-item"><div class="label">Rotación</div><div class="value">Invertir contenido</div></div>
+<div class="quick-ref-item"><div class="label">Mosaico</div><div class="value">Multipantalla HDMI</div></div>
+</div>
+<div class="info" style="margin-top:12px">ℹ️ <strong>Reproducción síncrona:</strong> Varios dispositivos reproducen exactamente igual al mismo tiempo</div>
+</div>
+</div>
+
+<!-- MOSAICO MULTIPANTALLA -->
+<div class="section" id="sec-mosaic">
+<div class="section-header" onclick="toggleSection('sec-mosaic')">
+<h3>🔲 Mosaico Multipantalla</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="step"><div class="step-num">1</div><div class="step-text">Conectar pantallas en cadena: <strong>HDMI-OUT → HDMI-IN</strong></div></div>
+<div class="step"><div class="step-num">2</div><div class="step-text">Ir a <strong>"Mosaico Multipantalla"</strong> en Gestión de pantallas</div></div>
+<div class="step"><div class="step-num">3</div><div class="step-text">Configurar distribución</div></div>
+<div class="quick-ref" style="margin-top:10px">
+<div class="quick-ref-item"><div class="label">Ancho máx</div><div class="value">4096 px</div></div>
+<div class="quick-ref-item"><div class="label">Dispositivos</div><div class="value">Máx 8</div></div>
+</div>
+<div class="tip">💡 Cargar contenido solo en la primera pantalla (la que tiene HDMI-OUT usado)</div>
+</div>
+</div>
+
+<!-- TROUBLESHOOTING -->
+<div class="section" id="sec-trouble">
+<div class="section-header" onclick="toggleSection('sec-trouble')">
+<h3>🔧 Solución de Problemas</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="warning" style="margin-top:0;margin-bottom:10px">
+<strong>¿Olvidaste la contraseña?</strong><br>
+Reset manual: mantener botón <strong>RESET 10 segundos</strong> (exterior de la Taurus)
+</div>
+<div class="quick-ref">
+<div class="quick-ref-item"><div class="label">No encuentra red</div><div class="value">Verificar antena WiFi</div></div>
+<div class="quick-ref-item"><div class="label">No conecta</div><div class="value">Probar 12345678</div></div>
+<div class="quick-ref-item"><div class="label">Sin imagen</div><div class="value">Verificar cable RJ45 a LED OUT</div></div>
+<div class="quick-ref-item"><div class="label">Cambiar fuente</div><div class="value">Gestión → Fuente de video</div></div>
+</div>
+<div class="tip" style="margin-top:10px">💡 <strong>Apps:</strong> ViPlex Handy (celular/tablet) | ViPlex Express (PC)</div>
+</div>
+</div>
+
+<!-- REQUISITOS -->
+<div class="section" id="sec-req">
+<div class="section-header" onclick="toggleSection('sec-req')">
+<h3>✅ Requisitos Previos</h3>
+<span class="arrow">▼</span>
+</div>
+<div class="section-content">
+<div class="step"><div class="step-num">✓</div><div class="step-text">Dispositivo <strong>Taurus o TU</strong> de NovaStar</div></div>
+<div class="step"><div class="step-num">✓</div><div class="step-text"><strong>Conexión eléctrica</strong> operativa</div></div>
+<div class="step"><div class="step-num">✓</div><div class="step-text">Cable <strong>RJ45</strong> de LED OUT a pantalla</div></div>
+<div class="step"><div class="step-num">✓</div><div class="step-text"><strong>Antena WiFi</strong> instalada</div></div>
+<div class="step"><div class="step-num">✓</div><div class="step-text">App <strong>ViPlex Handy</strong> instalada</div></div>
+</div>
+</div>
+
+<div class="footer">
+<div class="footer-logo">JUANSE<span>LED</span></div>
+<p>Soluciones en pantallas LED de alta tecnología</p>
+<p style="margin-top:10px;color:#666">www.dinalight.com</p>
+</div>
+
+</div>
+
+<script>
+function toggleSection(id) {
+  document.getElementById(id).classList.toggle('open');
+}
+</script>
+</body>
+</html>
